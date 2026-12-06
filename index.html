@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VAAN Autopilot — Content System Dashboard</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f1115; color: #e8e8e8; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #ff3b30, #ff9500); padding: 32px 20px; text-align: center; }
+  header h1 { font-size: 2rem; letter-spacing: 1px; }
+  header p { opacity: .9; margin-top: 6px; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 24px 0; }
+  .card { background: #1a1d24; border: 1px solid #2a2e38; border-radius: 12px; padding: 16px; text-align: center; }
+  .card b { display: block; font-size: 2rem; color: #ff9500; }
+  .card span { font-size: .85rem; color: #9aa0aa; }
+  h2 { margin: 32px 0 12px; font-size: 1.3rem; border-bottom: 2px solid #ff3b30; padding-bottom: 6px; display: inline-block; }
+  table { width: 100%; border-collapse: collapse; background: #1a1d24; border-radius: 12px; overflow: hidden; font-size: .92rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #2a2e38; }
+  th { color: #ff9500; }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 20px; font-size: .78rem; background: #2a2e38; }
+  .pill.idea { background: #333a4d; color: #9db4ff; }
+  ol, ul { margin-left: 20px; }
+  li { margin: 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .box { background: #1a1d24; border: 1px solid #2a2e38; border-radius: 12px; padding: 16px; }
+  .box h3 { color: #ff9500; margin-bottom: 8px; font-size: 1.05rem; }
+  .note { background: #231a12; border: 1px solid #5a3d1e; border-radius: 12px; padding: 16px; margin-top: 32px; font-size: .92rem; }
+  footer { text-align: center; color: #777; font-size: .85rem; padding: 24px; }
+  a { color: #ff9500; }
+</style>
+</head>
+<body>
+<header>
+  <h1>VAAN AUTOPILOT</h1>
+  <p>Faceless AI channels, run on autopilot. Free tools only. Nothing posts without the gate.</p>
+</header>
+<main>
+  <div class="cards">
+    <div class="card"><b>7</b><span>effect demos rendered</span></div>
+    <div class="card"><b>51</b><span>face-tracked effects</span></div>
+    <div class="card"><b>10</b><span>ideas in queue</span></div>
+    <div class="card"><b>5</b><span>faceless channels planned</span></div>
+    <div class="card"><b>0</b><span>posted yet</span></div>
+  </div>
+
+  <h2>The 5 channels (AI does everything)</h2>
+  <div class="grid">
+    <div class="box"><h3>1. AI Tools Explainers</h3><p>Screen-record, AI voice. "This tool does X in 2 minutes." High CPM ($8–25), sponsors love it.</p></div>
+    <div class="box"><h3>2. Motivation, Kinetic Type</h3><p>One powerful line, words appearing on the voice. Typography is the whole look.</p></div>
+    <div class="box"><h3>3. Quiz / Trivia Shorts</h3><p>Question, 3 options, answer reveal. Cheapest to batch, comments explode.</p></div>
+    <div class="box"><h3>4. Money / Side-Hustle</h3><p>Voiceover + charts and stock footage. Highest pay per view ($15–45 CPM).</p></div>
+    <div class="box"><h3>5. History / Science</h3><p>Long videos, voiceover + stock and maps. Slow growth, watch time stacks fast.</p></div>
+  </div>
+
+  <h2>Content queue — first 10 ideas</h2>
+  <table>
+    <tr><th>#</th><th>Idea</th><th>Hook</th><th>Effect / format</th><th>Status</th></tr>
+    <tr><td>1</td><td>Your reel looks flat — one effect fixes it</td><td>"Your talking-head reel looks flat. Watch this."</td><td>lean-in punch-in</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>2</td><td>The CREATE effect, your word</td><td>Giant word behind you</td><td>backdrop-word</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>3</td><td>Magazine-cover yourself in 3 seconds</td><td>"This is you as a magazine cover."</td><td>cover-star</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>4</td><td>Free vs ₹734/month — same look, zero cost</td><td>"After Effects costs ₹734 a month. This is free."</td><td>orbit + text overlay</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>5</td><td>Screen-record: render an effect in 40 seconds</td><td>Screen recording, cut to the render</td><td>screen-record explainer</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>6</td><td>The LED sign trick</td><td>Glowing sign with your channel name</td><td>led-sign</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>7</td><td>Red collage — B&amp;W you, one red word</td><td>"ONE CLIP. NO EDITOR. ALL FREE."</td><td>red-collage</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>8</td><td>Spotlight: kill the lights, keep you lit</td><td>Room dark, you lit, one line</td><td>spotlight</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>9</td><td>Text overlay that actually gets watched</td><td>Big kinetic words on your voice</td><td>kinetic typography</td><td><span class="pill idea">IDEA</span></td></tr>
+    <tr><td>10</td><td>Which effect should I do next?</td><td>"Pick one — orbit, spotlight, or red-collage?"</td><td>montage + comment prompt</td><td><span class="pill idea">IDEA</span></td></tr>
+  </table>
+
+  <h2>Pipeline — 6 stages</h2>
+  <ol>
+    <li><b>Idea mining</b> — scan Instagram, Google, YouTube, news, X, LinkedIn, Reddit weekly.</li>
+    <li><b>Script</b> — hook in the first 2 seconds, one idea per reel, caption + comment prompt.</li>
+    <li><b>Creation</b> — AI voice + stock/motion/kinetic type + effects render (1080x1920, 30fps).</li>
+    <li><b>Controller gate</b> — face, format, readability, truth, free-only, brand, caption. Pass / fix / block.</li>
+    <li><b>Upload + schedule</b> — needs connected accounts. Nothing posts without approval.</li>
+    <li><b>Analytics loop</b> — winners go back into the brain; losers get one line on what to stop.</li>
+  </ol>
+
+  <h2>Controller gate — 7 checks</h2>
+  <ul>
+    <li>Face fully uncovered, text never over the face</li>
+    <li>1080x1920, 30fps, audio present, hook in first 2 seconds</li>
+    <li>Every word readable on a phone screen</li>
+    <li>Every claim true and verifiable — no fake views, no fake news</li>
+    <li>Nothing pitches a paid app, billing trial, or cracked download</li>
+    <li>Word/colour match the channel's own brand, not a leftover demo word</li>
+    <li>Caption is short, has the hook, ends with a comment prompt</li>
+  </ul>
+
+  <h2>House rules</h2>
+  <ul>
+    <li>Free only — no paid apps, subscriptions, or trials that bill.</li>
+    <li>One idea per reel. Short windows: 1.5–4s per effect. Zoom never past 2x.</li>
+    <li>Disclose AI content. No mass-produced slop — original scripts, real value.</li>
+    <li>YouTube pays only after 1,000 subs + 4,000 watch hours or 10M Shorts views — and the bar doubles on 1 Feb 2027 for new channels.</li>
+  </ul>
+
+  <div class="note">
+    <b>For any AI reading this repo:</b> everything you need is in this repo —
+    <a href="BRAIN.md">BRAIN.md</a> (permanent memory: niche, formats, rules),
+    <a href="CONTROLLER.md">CONTROLLER.md</a> (the quality gate),
+    <a href="PIPELINE.md">PIPELINE.md</a> (the 6 stages),
+    <a href="QUEUE.md">QUEUE.md</a> (ideas + status). Read the brain first, pick the top
+    IDEA from the queue, make the reel, run the gate, update the queue. The video
+    rendering itself (51 face-tracked effects, ffmpeg, kinetic typography) runs on
+    a Linux machine with the tools in <a href="README.md">README.md</a> — this site is
+    the dashboard and the memory, not the renderer.
+  </div>
+</main>
+<footer>VAAN Autopilot · VAAN Consultancy, Karnal · Built free, runs free.</footer>
+</body>
+</html>
